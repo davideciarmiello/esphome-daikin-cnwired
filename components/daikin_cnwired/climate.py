@@ -16,6 +16,8 @@ from esphome.const import (
     UNIT_CELSIUS,
 )
 
+AUTO_LOAD = [ "binary_sensor", "sensor", "switch" ]
+
 # confs viste su https://github.com/lumixen/esphome-hlink-ac/blob/2026.7.1/components/hlink_ac/sensor/__init__.py
 
 CONF_RX_PIN = "rx_pin"
